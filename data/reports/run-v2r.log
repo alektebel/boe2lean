@@ -1,0 +1,16 @@
+a14.1 [ollama:qwen3.6-35b-a3b+think@v2r s0] ok {'normas': 10, 'ungrounded_spans': 0, 'gold_f1': 0.849}
+a14.2 [ollama:qwen3.6-35b-a3b+think@v2r s0] ok {'normas': 4, 'ungrounded_spans': 1, 'gold_f1': 0.64}
+a14.3 [ollama:qwen3.6-35b-a3b+think@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0, 'gold_f1': 0.923}
+a59.1 [ollama:qwen3.6-35b-a3b+think@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0, 'gold_f1': 0.842}
+a59.2 [ollama:qwen3.6-35b-a3b+think@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0, 'gold_f1': 0.857}
+a59.3 [ollama:qwen3.6-35b-a3b+think@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0, 'gold_f1': 1.0}
+a59.4 [ollama:qwen3.6-35b-a3b+think@v2r s0] ok {'normas': 3, 'ungrounded_spans': 0, 'gold_f1': 0.833}
+a59.5 [ollama:qwen3.6-35b-a3b+think@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0, 'gold_f1': 0.6}
+a14.1 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 11, 'ungrounded_spans': 0, 'gold_f1': 0.778}
+a14.2 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 4, 'ungrounded_spans': 0, 'gold_f1': 0.457}
+a14.3 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 3, 'ungrounded_spans': 0, 'gold_f1': 0.933}
+a59.1 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 4, 'ungrounded_spans': 0, 'gold_f1': 0.737}
+a59.2 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0, 'gold_f1': 0.857}
+a59.3 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0, 'gold_f1': 1.0}
+a59.4 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 4, 'ungrounded_spans': 0, 'gold_f1': 0.615}
+a59.5 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0, 'gold_f1': 0.333}

@@ -1,0 +1,27 @@
+[project]
+name = "boe2lean"
+version = "0.1.0"
+description = "Formalizing Spanish BOE legislation in Lean 4: extraction pipeline and evals"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "defusedxml>=0.7.1",
+    "httpx>=0.29.0",
+    "langfuse>=5.3.0",
+    "openai>=3.62.2",
+    "pydantic>=2.14.4",
+    "pymupdf>=2.2",
+    "rapidfuzz>=3.14.7",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+boe2lean = "boe2lean.cli:main"

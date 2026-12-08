@@ -1,0 +1,17 @@
+bash: no se puede establecer el grupo de proceso de terminal (-1): Función ioctl no apropiada para el dispositivo
+bash: no hay control de trabajos en este shell
+stty: 'entrada estándar': Función ioctl no apropiada para el dispositivo
+[a24] FAIL attempts=1 normas=None tests=None lectura=None literal=None/None 555.7s
+[a15] FAIL attempts=2 normas=None tests=None lectura=None literal=None/None 555.7s
+[a11] FAIL attempts=2 normas=0 tests=0 lectura=0 literal=0/0 556.0s
+[a23] OK  attempts=1 normas=14 tests=11 lectura=3 literal=14/14 572.4s
+[a19] OK  attempts=3 normas=13 tests=15 lectura=7 literal=13/13 326.3s
+[a36] OK  attempts=2 normas=12 tests=16 lectura=7 literal=12/12 339.7s
+[a22] OK  attempts=2 normas=8 tests=12 lectura=3 literal=8/8 388.1s
+[a47] FAIL attempts=5 normas=None tests=None lectura=None literal=None/None 206.8s
+[a51] FAIL attempts=5 normas=None tests=None lectura=None literal=None/None 210.2s
+[a53] FAIL attempts=5 normas=None tests=None lectura=None literal=None/None 204.6s
+[a55] FAIL attempts=5 normas=None tests=None lectura=None literal=None/None 209.4s
+[a88] OK  attempts=2 normas=13 tests=16 lectura=4 literal=13/13 248.3s
+[a2-3] OK  attempts=4 normas=10 tests=15 lectura=2 literal=10/10 817.5s
+6/13 articles compile

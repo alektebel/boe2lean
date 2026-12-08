@@ -1,0 +1,77 @@
+{
+  "textlayer": {
+    "pages_scored": 14,
+    "unaligned_pages": [
+      5
+    ],
+    "errors": [],
+    "cer": 0.0663,
+    "wer": 0.0719,
+    "num_recall": 0.7898,
+    "num_precision": 0.9838,
+    "citation_recall": 0.7821,
+    "worst_pages": [
+      {
+        "page": 65,
+        "align_score": 80.1,
+        "cer": 0.39824007220216606,
+        "wer": 0.40587449933244324,
+        "num_recall": 0.2857142857142857,
+        "num_precision": 0.8571428571428571,
+        "citation_recall": 0.3157894736842105
+      },
+      {
+        "page": 64,
+        "align_score": 80.6,
+        "cer": 0.2648413510747185,
+        "wer": 0.3226837060702875,
+        "num_recall": 0.19298245614035087,
+        "num_precision": 0.9166666666666666,
+        "citation_recall": 0.29411764705882354
+      },
+      {
+        "page": 49,
+        "align_score": 94.2,
+        "cer": 0.11637220259128386,
+        "wer": 0.11911764705882352,
+        "num_recall": 0.3181818181818182,
+        "num_precision": 1.0,
+        "citation_recall": 0.2
+      },
+      {
+        "page": 97,
+        "align_score": 96.5,
+        "cer": 0.07165109034267912,
+        "wer": 0.07586206896551724,
+        "num_recall": 1.0,
+        "num_precision": 1.0,
+        "citation_recall": null
+      },
+      {
+        "page": 62,
+        "align_score": 97.3,
+        "cer": 0.05433016020431855,
+        "wer": 0.05680119581464873,
+        "num_recall": 0.5333333333333333,
+        "num_precision": 1.0,
+        "citation_recall": 0.5
+      }
+    ]
+  },
+  "tesseract": {
+    "pages_scored": 0,
+    "unaligned_pages": [],
+    "errors": [
+      {
+        "page": 5,
+        "error": "Spanish data missing: sudo pacman -S tesseract-data-spa"
+      }
+    ],
+    "cer": null,
+    "wer": null,
+    "num_recall": null,
+    "num_precision": null,
+    "citation_recall": null,
+    "worst_pages": []
+  }
+}

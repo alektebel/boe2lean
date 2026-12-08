@@ -1,0 +1,79 @@
+{
+  "_scored_paragraphs": 146,
+  "_pages": [
+    8,
+    15,
+    17,
+    32,
+    57,
+    60,
+    63,
+    72,
+    83,
+    97
+  ],
+  "textlayer": {
+    "pages_scored": 10,
+    "errors": [],
+    "cer": 0.0001,
+    "wer": 0.0003,
+    "num_recall": 1.0,
+    "num_precision": 1.0,
+    "citation_recall": 1.0,
+    "missed_paragraphs": 0,
+    "worst_pages": [
+      {
+        "page": 63,
+        "cer": 0.0003
+      },
+      {
+        "page": 8,
+        "cer": 0.0
+      },
+      {
+        "page": 15,
+        "cer": 0.0
+      },
+      {
+        "page": 17,
+        "cer": 0.0
+      },
+      {
+        "page": 32,
+        "cer": 0.0
+      }
+    ]
+  },
+  "vlm:ollama:qwen3.6-35b-a3b": {
+    "pages_scored": 10,
+    "errors": [],
+    "cer": 0.0001,
+    "wer": 0.0003,
+    "num_recall": 1.0,
+    "num_precision": 1.0,
+    "citation_recall": 1.0,
+    "missed_paragraphs": 0,
+    "worst_pages": [
+      {
+        "page": 63,
+        "cer": 0.0003
+      },
+      {
+        "page": 8,
+        "cer": 0.0
+      },
+      {
+        "page": 15,
+        "cer": 0.0
+      },
+      {
+        "page": 17,
+        "cer": 0.0
+      },
+      {
+        "page": 32,
+        "cer": 0.0
+      }
+    ]
+  }
+}

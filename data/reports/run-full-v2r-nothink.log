@@ -1,0 +1,13 @@
+a1.1 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0}
+a1.2 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0}
+a1.3 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 12, 'ungrounded_spans': 0}
+a1.4 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0}
+a1.5 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0}
+a2.1 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 11, 'ungrounded_spans': 0}
+a2.2 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0}
+a3.1 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 4, 'ungrounded_spans': 2}
+a3.2 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 3, 'ungrounded_spans': 0}
+a3.3 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0}
+a3.4 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0}
+a3.5 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 2, 'ungrounded_spans': 1}
+a4.1 [ollama:qwen3.6-35b-a3b+nothink@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0}

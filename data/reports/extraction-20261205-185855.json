@@ -1,0 +1,1631 @@
+{
+  "ollama:qwen3.6-35b-a3b+nothink@v1": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.125,
+      "grounded_exact": 0.934,
+      "non_verbatim_spans": 0.0526,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 71,
+        "near": 1,
+        "discontinuous": 2,
+        "reconstructed": 2,
+        "invented": 0
+      },
+      "value_accuracy": 0.778,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 0.75,
+      "exception_links_per_cue": 0.333,
+      "normas_per_modal_cue": 2.333,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 1,
+        "spans": 76,
+        "exact": 71,
+        "near": 1,
+        "discontinuous": 2,
+        "reconstructed": 2,
+        "invented": 0,
+        "ungrounded": 4,
+        "value_ok": 7,
+        "value_wrong": 2,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 3,
+        "exc_cues": 3,
+        "exc_links": 1,
+        "modal_cues": 12,
+        "normas": 28,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.605,
+        "r": 0.517,
+        "f1": 0.558
+      },
+      "structure": {
+        "p": 0.547,
+        "r": 0.507,
+        "f1": 0.526
+      },
+      "surface": {
+        "p": 0.917,
+        "r": 0.55,
+        "f1": 0.687
+      },
+      "content": {
+        "p": 0.947,
+        "r": 0.805,
+        "f1": 0.871
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 0.5,
+          "r": 0.5,
+          "f1": 0.5
+        },
+        "condicion": {
+          "p": 0.667,
+          "r": 0.452,
+          "f1": 0.538
+        },
+        "consecuencia": {
+          "p": 0.643,
+          "r": 0.643,
+          "f1": 0.643
+        },
+        "plazo": {
+          "p": 0.889,
+          "r": 0.667,
+          "f1": 0.762
+        },
+        "cuantia": {
+          "p": 0.0,
+          "r": 0.0,
+          "f1": 0.0
+        },
+        "referencia": {
+          "p": 1.0,
+          "r": 0.429,
+          "f1": 0.6
+        },
+        "termino_abierto": {
+          "p": 0.091,
+          "r": 0.167,
+          "f1": 0.118
+        }
+      },
+      "modalidad_acc": 0.84,
+      "excepcion_acc": 0.92,
+      "norma_alignment_recall": 0.893,
+      "raw_normas": {
+        "pred": 28,
+        "gold": 28,
+        "aligned": 25,
+        "modalidad_ok": 21,
+        "excepcion_ok": 23
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": [
+      {
+        "apartado": "a14.1",
+        "sample": 0,
+        "examples": [
+          [
+            "reconstructed",
+            "consecuencia",
+            "su duración no podrá exceder de seis meses para técnicos y técnicas tituladas"
+          ],
+          [
+            "reconstructed",
+            "consecuencia",
+            "su duración no podrá exceder de dos meses para las demás personas trabajadoras"
+          ]
+        ]
+      },
+      {
+        "apartado": "a59.1",
+        "sample": 0,
+        "examples": [
+          [
+            "discontinuous",
+            "termino_abierto",
+            "fijado por ... convenio colectivo"
+          ],
+          [
+            "discontinuous",
+            "termino_abierto",
+            "prórroga ... tácita"
+          ]
+        ]
+      }
+    ]
+  },
+  "ollama:qwen3.6-35b-a3b+think@v1": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.0,
+      "grounded_exact": 1.0,
+      "non_verbatim_spans": 0.0,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 70,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 0.0,
+      "normas_per_modal_cue": 2.333,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 0,
+        "spans": 70,
+        "exact": 70,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0,
+        "ungrounded": 0,
+        "value_ok": 8,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 0,
+        "modal_cues": 12,
+        "normas": 28,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.829,
+        "r": 0.652,
+        "f1": 0.73
+      },
+      "structure": {
+        "p": 0.789,
+        "r": 0.652,
+        "f1": 0.714
+      },
+      "surface": {
+        "p": 1.0,
+        "r": 0.65,
+        "f1": 0.788
+      },
+      "content": {
+        "p": 0.978,
+        "r": 0.7,
+        "f1": 0.816
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 1.0,
+          "r": 0.75,
+          "f1": 0.857
+        },
+        "condicion": {
+          "p": 1.0,
+          "r": 0.419,
+          "f1": 0.591
+        },
+        "consecuencia": {
+          "p": 0.893,
+          "r": 0.893,
+          "f1": 0.893
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.75,
+          "f1": 0.857
+        },
+        "cuantia": {
+          "p": 0.0,
+          "r": 0.0,
+          "f1": 0.0
+        },
+        "referencia": {
+          "p": 1.0,
+          "r": 0.571,
+          "f1": 0.727
+        },
+        "termino_abierto": {
+          "p": 0.308,
+          "r": 0.667,
+          "f1": 0.421
+        }
+      },
+      "modalidad_acc": 0.85,
+      "excepcion_acc": 0.8,
+      "norma_alignment_recall": 0.714,
+      "raw_normas": {
+        "pred": 28,
+        "gold": 28,
+        "aligned": 20,
+        "modalidad_ok": 17,
+        "excepcion_ok": 16
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": []
+  },
+  "ollama:qwen3.6-35b-a3b+nothink@v2": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.0,
+      "grounded_exact": 0.977,
+      "non_verbatim_spans": 0.0233,
+      "hallucinated_spans": 0.0116,
+      "span_classes": {
+        "exact": 84,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 1,
+        "invented": 1
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 0.667,
+      "normas_per_modal_cue": 2.583,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 0,
+        "spans": 86,
+        "exact": 84,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 1,
+        "invented": 1,
+        "ungrounded": 2,
+        "value_ok": 11,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 2,
+        "modal_cues": 12,
+        "normas": 31,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.686,
+        "r": 0.663,
+        "f1": 0.674
+      },
+      "structure": {
+        "p": 0.618,
+        "r": 0.609,
+        "f1": 0.613
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.985,
+        "r": 0.777,
+        "f1": 0.868
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 0.5,
+          "r": 0.75,
+          "f1": 0.6
+        },
+        "condicion": {
+          "p": 0.5,
+          "r": 0.355,
+          "f1": 0.415
+        },
+        "consecuencia": {
+          "p": 0.742,
+          "r": 0.821,
+          "f1": 0.78
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 0.556,
+          "r": 0.833,
+          "f1": 0.667
+        }
+      },
+      "modalidad_acc": 0.889,
+      "excepcion_acc": 0.852,
+      "norma_alignment_recall": 0.964,
+      "raw_normas": {
+        "pred": 31,
+        "gold": 28,
+        "aligned": 27,
+        "modalidad_ok": 24,
+        "excepcion_ok": 23
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": [
+      {
+        "apartado": "a14.1",
+        "sample": 0,
+        "examples": [
+          [
+            "reconstructed",
+            "consecuencia",
+            "no podrá exceder de dos meses para las demás personas trabajadoras"
+          ]
+        ]
+      },
+      {
+        "apartado": "a59.4",
+        "sample": 0,
+        "examples": [
+          [
+            "invented",
+            "consecuencia",
+            "se computará a todos los efectos"
+          ]
+        ]
+      }
+    ]
+  },
+  "ollama:qwen3.6-35b-a3b+think@v2": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.0,
+      "grounded_exact": 1.0,
+      "non_verbatim_spans": 0.0,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 53,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 0.333,
+      "normas_per_modal_cue": 1.583,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 0,
+        "spans": 53,
+        "exact": 53,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0,
+        "ungrounded": 0,
+        "value_ok": 11,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 1,
+        "modal_cues": 12,
+        "normas": 19,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.792,
+        "r": 0.472,
+        "f1": 0.592
+      },
+      "structure": {
+        "p": 0.714,
+        "r": 0.362,
+        "f1": 0.481
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.974,
+        "r": 0.441,
+        "f1": 0.607
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 1.0,
+          "r": 0.5,
+          "f1": 0.667
+        },
+        "condicion": {
+          "p": 0.0,
+          "r": 0.0,
+          "f1": 0.0
+        },
+        "consecuencia": {
+          "p": 0.947,
+          "r": 0.643,
+          "f1": 0.766
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 0.357,
+          "r": 0.833,
+          "f1": 0.5
+        }
+      },
+      "modalidad_acc": 0.933,
+      "excepcion_acc": 0.933,
+      "norma_alignment_recall": 0.536,
+      "raw_normas": {
+        "pred": 19,
+        "gold": 28,
+        "aligned": 15,
+        "modalidad_ok": 14,
+        "excepcion_ok": 14
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": []
+  },
+  "ollama:qwen3.6-35b-a3b+think@v2r": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.0,
+      "grounded_exact": 0.974,
+      "non_verbatim_spans": 0.0132,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 74,
+        "near": 1,
+        "discontinuous": 0,
+        "reconstructed": 1,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 1.0,
+      "normas_per_modal_cue": 2.083,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 0,
+        "spans": 76,
+        "exact": 74,
+        "near": 1,
+        "discontinuous": 0,
+        "reconstructed": 1,
+        "invented": 0,
+        "ungrounded": 1,
+        "value_ok": 11,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 3,
+        "modal_cues": 12,
+        "normas": 25,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.882,
+        "r": 0.753,
+        "f1": 0.812
+      },
+      "structure": {
+        "p": 0.862,
+        "r": 0.725,
+        "f1": 0.787
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.947,
+        "r": 0.962,
+        "f1": 0.955
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 1.0,
+          "r": 0.75,
+          "f1": 0.857
+        },
+        "condicion": {
+          "p": 0.846,
+          "r": 0.71,
+          "f1": 0.772
+        },
+        "consecuencia": {
+          "p": 0.92,
+          "r": 0.821,
+          "f1": 0.868
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 0.5,
+          "r": 0.333,
+          "f1": 0.4
+        }
+      },
+      "modalidad_acc": 0.92,
+      "excepcion_acc": 0.88,
+      "norma_alignment_recall": 0.893,
+      "raw_normas": {
+        "pred": 25,
+        "gold": 28,
+        "aligned": 25,
+        "modalidad_ok": 23,
+        "excepcion_ok": 22
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": [
+      {
+        "apartado": "a14.2",
+        "sample": 0,
+        "examples": [
+          [
+            "reconstructed",
+            "consecuencia",
+            "la resolución de la relación laboral podrá producirse a instancia de cualquiera de las partes"
+          ]
+        ]
+      }
+    ]
+  },
+  "ollama:qwen3.6-35b-a3b+nothink@v2r": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.0,
+      "grounded_exact": 0.979,
+      "non_verbatim_spans": 0.0128,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 229,
+        "near": 2,
+        "discontinuous": 0,
+        "reconstructed": 3,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 1.6,
+      "normas_per_modal_cue": 3.65,
+      "raw": {
+        "outputs": 21,
+        "valid": 21,
+        "repaired": 0,
+        "spans": 234,
+        "exact": 229,
+        "near": 2,
+        "discontinuous": 0,
+        "reconstructed": 3,
+        "invented": 0,
+        "ungrounded": 3,
+        "value_ok": 11,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 9,
+        "ref_hit": 9,
+        "exc_cues": 5,
+        "exc_links": 8,
+        "modal_cues": 20,
+        "normas": 73,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.639,
+        "r": 0.775,
+        "f1": 0.701
+      },
+      "structure": {
+        "p": 0.578,
+        "r": 0.754,
+        "f1": 0.654
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.936,
+        "r": 0.994,
+        "f1": 0.964
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 0.5,
+          "r": 0.75,
+          "f1": 0.6
+        },
+        "condicion": {
+          "p": 0.489,
+          "r": 0.742,
+          "f1": 0.59
+        },
+        "consecuencia": {
+          "p": 0.7,
+          "r": 0.75,
+          "f1": 0.724
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 0.714,
+          "r": 0.833,
+          "f1": 0.769
+        }
+      },
+      "modalidad_acc": 0.92,
+      "excepcion_acc": 0.84,
+      "norma_alignment_recall": 0.893,
+      "raw_normas": {
+        "pred": 30,
+        "gold": 28,
+        "aligned": 25,
+        "modalidad_ok": 23,
+        "excepcion_ok": 21
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": [
+      {
+        "apartado": "a3.1",
+        "sample": 0,
+        "examples": [
+          [
+            "reconstructed",
+            "consecuencia",
+            "se regulan: b) Por los convenios colectivos."
+          ],
+          [
+            "reconstructed",
+            "consecuencia",
+            "se regulan: d) Por los usos y costumbres locales y profesionales."
+          ]
+        ]
+      },
+      {
+        "apartado": "a3.5",
+        "sample": 0,
+        "examples": [
+          [
+            "reconstructed",
+            "consecuencia",
+            "no podrán disponer válidamente, de los derechos que tengan reconocidos por disposiciones legales de derecho necesario."
+          ]
+        ]
+      }
+    ]
+  },
+  "qdiv:unlimited:qwen/qwen4-35b@v2r": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.052,
+      "grounded_exact": 1.0,
+      "non_verbatim_spans": 0.0,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 795,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0
+      },
+      "value_accuracy": 0.98,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 1.105,
+      "normas_per_modal_cue": 2.565,
+      "raw": {
+        "outputs": 58,
+        "valid": 58,
+        "repaired": 3,
+        "spans": 795,
+        "exact": 795,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0,
+        "ungrounded": 0,
+        "value_ok": 50,
+        "value_wrong": 1,
+        "value_missing": 0,
+        "dur_cues": 38,
+        "dur_hit": 38,
+        "ref_cues": 52,
+        "ref_hit": 52,
+        "exc_cues": 19,
+        "exc_links": 21,
+        "modal_cues": 115,
+        "normas": 295,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.87,
+        "r": 0.753,
+        "f1": 0.807
+      },
+      "structure": {
+        "p": 0.847,
+        "r": 0.725,
+        "f1": 0.781
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.936,
+        "r": 1.0,
+        "f1": 0.967
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 1.0,
+          "r": 0.75,
+          "f1": 0.857
+        },
+        "condicion": {
+          "p": 0.87,
+          "r": 0.645,
+          "f1": 0.741
+        },
+        "consecuencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 0.6,
+          "r": 0.5,
+          "f1": 0.545
+        }
+      },
+      "modalidad_acc": 0.889,
+      "excepcion_acc": 0.889,
+      "norma_alignment_recall": 0.964,
+      "raw_normas": {
+        "pred": 28,
+        "gold": 28,
+        "aligned": 27,
+        "modalidad_ok": 24,
+        "excepcion_ok": 24
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": []
+  },
+  "qdiv:unlimited:qwen/qwen-3.8-27b@v2r": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.0,
+      "grounded_exact": 1.0,
+      "non_verbatim_spans": 0.0,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 83,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 1.0,
+      "normas_per_modal_cue": 2.333,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 0,
+        "spans": 83,
+        "exact": 83,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0,
+        "ungrounded": 0,
+        "value_ok": 11,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 3,
+        "modal_cues": 12,
+        "normas": 28,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.831,
+        "r": 0.775,
+        "f1": 0.802
+      },
+      "structure": {
+        "p": 0.8,
+        "r": 0.754,
+        "f1": 0.776
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.934,
+        "r": 1.0,
+        "f1": 0.966
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 1.0,
+          "r": 0.75,
+          "f1": 0.857
+        },
+        "condicion": {
+          "p": 0.75,
+          "r": 0.677,
+          "f1": 0.712
+        },
+        "consecuencia": {
+          "p": 0.893,
+          "r": 0.893,
+          "f1": 0.893
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 0.5,
+          "r": 0.5,
+          "f1": 0.5
+        }
+      },
+      "modalidad_acc": 0.893,
+      "excepcion_acc": 0.929,
+      "norma_alignment_recall": 1.0,
+      "raw_normas": {
+        "pred": 28,
+        "gold": 28,
+        "aligned": 28,
+        "modalidad_ok": 25,
+        "excepcion_ok": 26
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": []
+  },
+  "qdiv:unlimited:qwen/qwen3.6-35b@v2r": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.0,
+      "grounded_exact": 1.0,
+      "non_verbatim_spans": 0.0,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 84,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 1.0,
+      "normas_per_modal_cue": 2.167,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 0,
+        "spans": 84,
+        "exact": 84,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0,
+        "ungrounded": 0,
+        "value_ok": 11,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 3,
+        "modal_cues": 12,
+        "normas": 26,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.869,
+        "r": 0.82,
+        "f1": 0.844
+      },
+      "structure": {
+        "p": 0.848,
+        "r": 0.812,
+        "f1": 0.83
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.931,
+        "r": 1.0,
+        "f1": 0.964
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "condicion": {
+          "p": 0.828,
+          "r": 0.774,
+          "f1": 0.8
+        },
+        "consecuencia": {
+          "p": 0.923,
+          "r": 0.857,
+          "f1": 0.889
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 0.571,
+          "r": 0.667,
+          "f1": 0.615
+        }
+      },
+      "modalidad_acc": 0.923,
+      "excepcion_acc": 0.885,
+      "norma_alignment_recall": 0.929,
+      "raw_normas": {
+        "pred": 26,
+        "gold": 28,
+        "aligned": 26,
+        "modalidad_ok": 24,
+        "excepcion_ok": 23
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": []
+  },
+  "qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.125,
+      "grounded_exact": 1.0,
+      "non_verbatim_spans": 0.0,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 91,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 1.0,
+      "normas_per_modal_cue": 2.417,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 1,
+        "spans": 91,
+        "exact": 91,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0,
+        "ungrounded": 0,
+        "value_ok": 11,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 3,
+        "modal_cues": 12,
+        "normas": 29,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.824,
+        "r": 0.843,
+        "f1": 0.833
+      },
+      "structure": {
+        "p": 0.795,
+        "r": 0.841,
+        "f1": 0.817
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.949,
+        "r": 1.0,
+        "f1": 0.974
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 0.5,
+          "r": 0.5,
+          "f1": 0.5
+        },
+        "condicion": {
+          "p": 0.743,
+          "r": 0.839,
+          "f1": 0.788
+        },
+        "consecuencia": {
+          "p": 0.862,
+          "r": 0.893,
+          "f1": 0.877
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        }
+      },
+      "modalidad_acc": 0.88,
+      "excepcion_acc": 0.92,
+      "norma_alignment_recall": 0.893,
+      "raw_normas": {
+        "pred": 29,
+        "gold": 28,
+        "aligned": 25,
+        "modalidad_ok": 22,
+        "excepcion_ok": 23
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": []
+  },
+  "qdiv:subscription:z.ai/glm-5.3@v2r": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.0,
+      "grounded_exact": 0.989,
+      "non_verbatim_spans": 0.0,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 90,
+        "near": 1,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 1.0,
+      "normas_per_modal_cue": 2.167,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 0,
+        "spans": 91,
+        "exact": 90,
+        "near": 1,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0,
+        "ungrounded": 0,
+        "value_ok": 11,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 3,
+        "modal_cues": 12,
+        "normas": 26,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.802,
+        "r": 0.82,
+        "f1": 0.811
+      },
+      "structure": {
+        "p": 0.767,
+        "r": 0.812,
+        "f1": 0.789
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.932,
+        "r": 1.0,
+        "f1": 0.965
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 0.5,
+          "r": 1.0,
+          "f1": 0.667
+        },
+        "condicion": {
+          "p": 0.75,
+          "r": 0.774,
+          "f1": 0.762
+        },
+        "consecuencia": {
+          "p": 0.885,
+          "r": 0.821,
+          "f1": 0.852
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 0.714,
+          "r": 0.833,
+          "f1": 0.769
+        }
+      },
+      "modalidad_acc": 0.96,
+      "excepcion_acc": 0.88,
+      "norma_alignment_recall": 0.893,
+      "raw_normas": {
+        "pred": 26,
+        "gold": 28,
+        "aligned": 25,
+        "modalidad_ok": 24,
+        "excepcion_ok": 22
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": []
+  },
+  "qdiv:subscription:moonshotai/kimi-k3@v2r": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.25,
+      "grounded_exact": 1.0,
+      "non_verbatim_spans": 0.0,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 95,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 1.0,
+      "normas_per_modal_cue": 2.417,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 2,
+        "spans": 95,
+        "exact": 95,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0,
+        "ungrounded": 0,
+        "value_ok": 11,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 3,
+        "modal_cues": 12,
+        "normas": 29,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.863,
+        "r": 0.921,
+        "f1": 0.891
+      },
+      "structure": {
+        "p": 0.844,
+        "r": 0.942,
+        "f1": 0.89
+      },
+      "surface": {
+        "p": 0.944,
+        "r": 0.85,
+        "f1": 0.895
+      },
+      "content": {
+        "p": 0.932,
+        "r": 0.999,
+        "f1": 0.965
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 0.667,
+          "r": 1.0,
+          "f1": 0.8
+        },
+        "condicion": {
+          "p": 0.829,
+          "r": 0.935,
+          "f1": 0.879
+        },
+        "consecuencia": {
+          "p": 0.931,
+          "r": 0.964,
+          "f1": 0.947
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.833,
+          "f1": 0.909
+        },
+        "cuantia": {
+          "p": 1.0,
+          "r": 1.0,
+          "f1": 1.0
+        },
+        "referencia": {
+          "p": 0.857,
+          "r": 0.857,
+          "f1": 0.857
+        },
+        "termino_abierto": {
+          "p": 0.714,
+          "r": 0.833,
+          "f1": 0.769
+        }
+      },
+      "modalidad_acc": 0.929,
+      "excepcion_acc": 0.929,
+      "norma_alignment_recall": 1.0,
+      "raw_normas": {
+        "pred": 29,
+        "gold": 28,
+        "aligned": 28,
+        "modalidad_ok": 26,
+        "excepcion_ok": 26
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": []
+  },
+  "_cross_model_agreement": {
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs ollama:qwen3.6-35b-a3b+think@v1": 0.56,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs ollama:qwen3.6-35b-a3b+nothink@v2": 0.655,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs ollama:qwen3.6-35b-a3b+think@v2": 0.446,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs ollama:qwen3.6-35b-a3b+think@v2r": 0.69,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs ollama:qwen3.6-35b-a3b+nothink@v2r": 0.676,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs qdiv:unlimited:qwen/qwen4-35b@v2r": 0.661,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs qdiv:unlimited:qwen/qwen-3.8-27b@v2r": 0.655,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs qdiv:unlimited:qwen/qwen3.6-35b@v2r": 0.674,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": 0.648,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.59,
+    "ollama:qwen3.6-35b-a3b+nothink@v1 vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.602,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs ollama:qwen3.6-35b-a3b+nothink@v2": 0.56,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs ollama:qwen3.6-35b-a3b+think@v2": 0.591,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs ollama:qwen3.6-35b-a3b+think@v2r": 0.633,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs ollama:qwen3.6-35b-a3b+nothink@v2r": 0.555,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs qdiv:unlimited:qwen/qwen4-35b@v2r": 0.607,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs qdiv:unlimited:qwen/qwen-3.8-27b@v2r": 0.588,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs qdiv:unlimited:qwen/qwen3.6-35b@v2r": 0.63,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": 0.581,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.557,
+    "ollama:qwen3.6-35b-a3b+think@v1 vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.607,
+    "ollama:qwen3.6-35b-a3b+nothink@v2 vs ollama:qwen3.6-35b-a3b+think@v2": 0.5,
+    "ollama:qwen3.6-35b-a3b+nothink@v2 vs ollama:qwen3.6-35b-a3b+think@v2r": 0.69,
+    "ollama:qwen3.6-35b-a3b+nothink@v2 vs ollama:qwen3.6-35b-a3b+nothink@v2r": 0.755,
+    "ollama:qwen3.6-35b-a3b+nothink@v2 vs qdiv:unlimited:qwen/qwen4-35b@v2r": 0.709,
+    "ollama:qwen3.6-35b-a3b+nothink@v2 vs qdiv:unlimited:qwen/qwen-3.8-27b@v2r": 0.658,
+    "ollama:qwen3.6-35b-a3b+nothink@v2 vs qdiv:unlimited:qwen/qwen3.6-35b@v2r": 0.716,
+    "ollama:qwen3.6-35b-a3b+nothink@v2 vs qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": 0.717,
+    "ollama:qwen3.6-35b-a3b+nothink@v2 vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.612,
+    "ollama:qwen3.6-35b-a3b+nothink@v2 vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.679,
+    "ollama:qwen3.6-35b-a3b+think@v2 vs ollama:qwen3.6-35b-a3b+think@v2r": 0.551,
+    "ollama:qwen3.6-35b-a3b+think@v2 vs ollama:qwen3.6-35b-a3b+nothink@v2r": 0.496,
+    "ollama:qwen3.6-35b-a3b+think@v2 vs qdiv:unlimited:qwen/qwen4-35b@v2r": 0.547,
+    "ollama:qwen3.6-35b-a3b+think@v2 vs qdiv:unlimited:qwen/qwen-3.8-27b@v2r": 0.57,
+    "ollama:qwen3.6-35b-a3b+think@v2 vs qdiv:unlimited:qwen/qwen3.6-35b@v2r": 0.533,
+    "ollama:qwen3.6-35b-a3b+think@v2 vs qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": 0.492,
+    "ollama:qwen3.6-35b-a3b+think@v2 vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.538,
+    "ollama:qwen3.6-35b-a3b+think@v2 vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.526,
+    "ollama:qwen3.6-35b-a3b+think@v2r vs ollama:qwen3.6-35b-a3b+nothink@v2r": 0.739,
+    "ollama:qwen3.6-35b-a3b+think@v2r vs qdiv:unlimited:qwen/qwen4-35b@v2r": 0.896,
+    "ollama:qwen3.6-35b-a3b+think@v2r vs qdiv:unlimited:qwen/qwen-3.8-27b@v2r": 0.84,
+    "ollama:qwen3.6-35b-a3b+think@v2r vs qdiv:unlimited:qwen/qwen3.6-35b@v2r": 0.922,
+    "ollama:qwen3.6-35b-a3b+think@v2r vs qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": 0.818,
+    "ollama:qwen3.6-35b-a3b+think@v2r vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.826,
+    "ollama:qwen3.6-35b-a3b+think@v2r vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.809,
+    "ollama:qwen3.6-35b-a3b+nothink@v2r vs qdiv:unlimited:qwen/qwen4-35b@v2r": 0.647,
+    "ollama:qwen3.6-35b-a3b+nothink@v2r vs qdiv:unlimited:qwen/qwen-3.8-27b@v2r": 0.744,
+    "ollama:qwen3.6-35b-a3b+nothink@v2r vs qdiv:unlimited:qwen/qwen3.6-35b@v2r": 0.771,
+    "ollama:qwen3.6-35b-a3b+nothink@v2r vs qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": 0.755,
+    "ollama:qwen3.6-35b-a3b+nothink@v2r vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.746,
+    "ollama:qwen3.6-35b-a3b+nothink@v2r vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.729,
+    "qdiv:unlimited:qwen/qwen4-35b@v2r vs qdiv:unlimited:qwen/qwen-3.8-27b@v2r": 0.867,
+    "qdiv:unlimited:qwen/qwen4-35b@v2r vs qdiv:unlimited:qwen/qwen3.6-35b@v2r": 0.933,
+    "qdiv:unlimited:qwen/qwen4-35b@v2r vs qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": 0.849,
+    "qdiv:unlimited:qwen/qwen4-35b@v2r vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.823,
+    "qdiv:unlimited:qwen/qwen4-35b@v2r vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.84,
+    "qdiv:unlimited:qwen/qwen-3.8-27b@v2r vs qdiv:unlimited:qwen/qwen3.6-35b@v2r": 0.857,
+    "qdiv:unlimited:qwen/qwen-3.8-27b@v2r vs qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": 0.795,
+    "qdiv:unlimited:qwen/qwen-3.8-27b@v2r vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.855,
+    "qdiv:unlimited:qwen/qwen-3.8-27b@v2r vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.805,
+    "qdiv:unlimited:qwen/qwen3.6-35b@v2r vs qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r": 0.858,
+    "qdiv:unlimited:qwen/qwen3.6-35b@v2r vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.839,
+    "qdiv:unlimited:qwen/qwen3.6-35b@v2r vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.856,
+    "qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r vs qdiv:subscription:z.ai/glm-5.3@v2r": 0.811,
+    "qdiv:subscription:deepseek/deepseek-v4.1-flash@v2r vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.842,
+    "qdiv:subscription:z.ai/glm-5.3@v2r vs qdiv:subscription:moonshotai/kimi-k3@v2r": 0.841
+  },
+  "_rules_baseline": {
+    "surface": {
+      "p": 0.944,
+      "r": 0.85,
+      "f1": 0.895
+    },
+    "per_type": {
+      "plazo": {
+        "p": 1.0,
+        "r": 0.833,
+        "f1": 0.909
+      },
+      "cuantia": {
+        "p": 1.0,
+        "r": 1.0,
+        "f1": 1.0
+      },
+      "referencia": {
+        "p": 0.857,
+        "r": 0.857,
+        "f1": 0.857
+      }
+    },
+    "value_accuracy": 1.0
+  }
+}

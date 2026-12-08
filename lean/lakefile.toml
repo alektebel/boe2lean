@@ -1,0 +1,10 @@
+name = "boe2lean"
+version = "0.1.0"
+defaultTargets = ["LexBOE", "ET"]
+
+[[lean_lib]]
+name = "LexBOE"
+
+[[lean_lib]]
+name = "ET"
+globs = ["ET.+"]

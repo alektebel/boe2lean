@@ -1,0 +1,16 @@
+bash: no se puede establecer el grupo de proceso de terminal (-1): Función ioctl no apropiada para el dispositivo
+bash: no hay control de trabajos en este shell
+stty: 'entrada estándar': Función ioctl no apropiada para el dispositivo
+[1/438] a1.4 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 3, 'ungrounded_spans': 0}
+[2/438] a1.5 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0}
+[3/438] a1.1 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0}
+[4/438] a1.2 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0}
+[5/438] a2.1 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 12, 'ungrounded_spans': 0}
+[6/438] a2.2 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 1, 'ungrounded_spans': 0}
+[7/438] a3.2 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 3, 'ungrounded_spans': 0}
+[8/438] a3.4 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0}
+[9/438] a3.3 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0}
+[10/438] a3.5 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 2, 'ungrounded_spans': 0}
+[11/438] a4.1 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 7, 'ungrounded_spans': 0}
+[12/438] a1.3 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] FAIL Expecting value: line 1 column 1 (char 0)
+[13/438] a4.2 [qdiv:subscription:moonshotai/kimi-k3@v2r s0] ok {'normas': 9, 'ungrounded_spans': 0}

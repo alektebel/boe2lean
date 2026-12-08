@@ -1,0 +1,32 @@
+{
+  "_scored_paragraphs": 40,
+  "_pages": [
+    19,
+    20,
+    21
+  ],
+  "textlayer": {
+    "pages_scored": 3,
+    "errors": [],
+    "cer": 0.0,
+    "wer": 0.0,
+    "num_recall": 1.0,
+    "num_precision": 1.0,
+    "citation_recall": 1.0,
+    "missed_paragraphs": 0,
+    "worst_pages": [
+      {
+        "page": 19,
+        "cer": 0.0
+      },
+      {
+        "page": 20,
+        "cer": 0.0
+      },
+      {
+        "page": 21,
+        "cer": 0.0
+      }
+    ]
+  }
+}

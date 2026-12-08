@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# re-downloadable / regenerable
+data/raw/
+data/cache/
+# Lean build output
+lean/.lake/
+# scratch output of anomaly / sensitivity probes (regenerable, ~95 MB)
+lean/Gen/*-probe/
+lean/Gen/*-sens/

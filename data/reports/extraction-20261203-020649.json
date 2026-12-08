@@ -1,0 +1,263 @@
+{
+  "ollama:qwen3.6-35b-a3b+nothink": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.111,
+      "grounded_exact": 0.94,
+      "non_verbatim_spans": 0.0476,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 79,
+        "near": 1,
+        "discontinuous": 2,
+        "reconstructed": 2,
+        "invented": 0
+      },
+      "value_accuracy": 0.8,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 0.75,
+      "exception_links_per_cue": 0.333,
+      "normas_per_modal_cue": 2.385,
+      "raw": {
+        "outputs": 9,
+        "valid": 9,
+        "repaired": 1,
+        "spans": 84,
+        "exact": 79,
+        "near": 1,
+        "discontinuous": 2,
+        "reconstructed": 2,
+        "invented": 0,
+        "ungrounded": 4,
+        "value_ok": 8,
+        "value_wrong": 2,
+        "value_missing": 0,
+        "dur_cues": 10,
+        "dur_hit": 10,
+        "ref_cues": 4,
+        "ref_hit": 3,
+        "exc_cues": 3,
+        "exc_links": 1,
+        "modal_cues": 13,
+        "normas": 31,
+        "gold_apartados": 9
+      }
+    },
+    "B_gold": {
+      "apartados": 9,
+      "micro": {
+        "p": 0.583,
+        "r": 0.516,
+        "f1": 0.547
+      },
+      "content": {
+        "p": 0.953,
+        "r": 0.823,
+        "f1": 0.883
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 0.5,
+          "r": 0.5,
+          "f1": 0.5
+        },
+        "condicion": {
+          "p": 0.625,
+          "r": 0.455,
+          "f1": 0.526
+        },
+        "consecuencia": {
+          "p": 0.613,
+          "r": 0.613,
+          "f1": 0.613
+        },
+        "plazo": {
+          "p": 0.9,
+          "r": 0.692,
+          "f1": 0.783
+        },
+        "cuantia": {
+          "p": 0.0,
+          "r": 0.0,
+          "f1": 0.0
+        },
+        "referencia": {
+          "p": 1.0,
+          "r": 0.429,
+          "f1": 0.6
+        },
+        "termino_abierto": {
+          "p": 0.083,
+          "r": 0.167,
+          "f1": 0.111
+        }
+      },
+      "modalidad_acc": 0.821,
+      "excepcion_acc": 0.929,
+      "norma_alignment_recall": 0.903,
+      "raw_normas": {
+        "pred": 31,
+        "gold": 31,
+        "aligned": 28,
+        "modalidad_ok": 23,
+        "excepcion_ok": 26
+      }
+    },
+    "C_stability": {
+      "self_consistency": 1.0,
+      "least_stable": [
+        [
+          "a59.4",
+          1.0
+        ]
+      ]
+    },
+    "worst_grounding": [
+      {
+        "apartado": "a14.1",
+        "sample": 0,
+        "examples": [
+          [
+            "reconstructed",
+            "consecuencia",
+            "su duración no podrá exceder de seis meses para técnicos y técnicas tituladas"
+          ],
+          [
+            "reconstructed",
+            "consecuencia",
+            "su duración no podrá exceder de dos meses para las demás personas trabajadoras"
+          ]
+        ]
+      },
+      {
+        "apartado": "a59.1",
+        "sample": 0,
+        "examples": [
+          [
+            "discontinuous",
+            "termino_abierto",
+            "fijado por ... convenio colectivo"
+          ],
+          [
+            "discontinuous",
+            "termino_abierto",
+            "prórroga ... tácita"
+          ]
+        ]
+      }
+    ]
+  },
+  "ollama:qwen3.6-35b-a3b+think": {
+    "A_reference_free": {
+      "validity": 1.0,
+      "repair_rate": 0.0,
+      "grounded_exact": 1.0,
+      "non_verbatim_spans": 0.0,
+      "hallucinated_spans": 0.0,
+      "span_classes": {
+        "exact": 70,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0
+      },
+      "value_accuracy": 1.0,
+      "duration_cue_recall": 1.0,
+      "reference_cue_recall": 1.0,
+      "exception_links_per_cue": 0.0,
+      "normas_per_modal_cue": 2.333,
+      "raw": {
+        "outputs": 8,
+        "valid": 8,
+        "repaired": 0,
+        "spans": 70,
+        "exact": 70,
+        "near": 0,
+        "discontinuous": 0,
+        "reconstructed": 0,
+        "invented": 0,
+        "ungrounded": 0,
+        "value_ok": 8,
+        "value_wrong": 0,
+        "value_missing": 0,
+        "dur_cues": 9,
+        "dur_hit": 9,
+        "ref_cues": 4,
+        "ref_hit": 4,
+        "exc_cues": 3,
+        "exc_links": 0,
+        "modal_cues": 12,
+        "normas": 28,
+        "gold_apartados": 8
+      }
+    },
+    "B_gold": {
+      "apartados": 8,
+      "micro": {
+        "p": 0.829,
+        "r": 0.652,
+        "f1": 0.73
+      },
+      "content": {
+        "p": 0.978,
+        "r": 0.7,
+        "f1": 0.816
+      },
+      "per_type": {
+        "destinatario": {
+          "p": 1.0,
+          "r": 0.75,
+          "f1": 0.857
+        },
+        "condicion": {
+          "p": 1.0,
+          "r": 0.419,
+          "f1": 0.591
+        },
+        "consecuencia": {
+          "p": 0.893,
+          "r": 0.893,
+          "f1": 0.893
+        },
+        "plazo": {
+          "p": 1.0,
+          "r": 0.75,
+          "f1": 0.857
+        },
+        "cuantia": {
+          "p": 0.0,
+          "r": 0.0,
+          "f1": 0.0
+        },
+        "referencia": {
+          "p": 1.0,
+          "r": 0.571,
+          "f1": 0.727
+        },
+        "termino_abierto": {
+          "p": 0.308,
+          "r": 0.667,
+          "f1": 0.421
+        }
+      },
+      "modalidad_acc": 0.85,
+      "excepcion_acc": 0.8,
+      "norma_alignment_recall": 0.714,
+      "raw_normas": {
+        "pred": 28,
+        "gold": 28,
+        "aligned": 20,
+        "modalidad_ok": 17,
+        "excepcion_ok": 16
+      }
+    },
+    "C_stability": {
+      "self_consistency": null,
+      "least_stable": []
+    },
+    "worst_grounding": []
+  },
+  "_cross_model_agreement": {
+    "ollama:qwen3.6-35b-a3b+nothink vs ollama:qwen3.6-35b-a3b+think": 0.56
+  }
+}

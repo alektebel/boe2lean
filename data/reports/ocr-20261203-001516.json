@@ -1,0 +1,52 @@
+{
+  "_scored_paragraphs": 225,
+  "_pages": [
+    5,
+    17,
+    27,
+    33,
+    38,
+    45,
+    49,
+    51,
+    53,
+    61,
+    62,
+    64,
+    65,
+    74,
+    97
+  ],
+  "textlayer": {
+    "pages_scored": 15,
+    "errors": [],
+    "cer": 0.0001,
+    "wer": 0.0005,
+    "num_recall": 1.0,
+    "num_precision": 1.0,
+    "citation_recall": 1.0,
+    "missed_paragraphs": 0,
+    "worst_pages": [
+      {
+        "page": 49,
+        "cer": 0.0009
+      },
+      {
+        "page": 65,
+        "cer": 0.0003
+      },
+      {
+        "page": 5,
+        "cer": 0.0
+      },
+      {
+        "page": 17,
+        "cer": 0.0
+      },
+      {
+        "page": 27,
+        "cer": 0.0
+      }
+    ]
+  }
+}
